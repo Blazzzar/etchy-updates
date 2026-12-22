@@ -4,13 +4,13 @@
 	"homepage": "https://github.com/Blazzzar/etchy",
 	"channels": {
 		"stable": {
-			"version": "3.1.0",
+			"version": "3.1.1",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/etchy-updates/zips/etchy-3.1.0.zip",
+			"download_url": "https://blazzzar.github.io/etchy-updates/zips/etchy-3.1.1.zip",
 			"sections": {
-				"changelog": "<h4>3.1.0</h4><p>Cutline 3.0.0 renamed Etchy and packaged as a WordPress plugin (slug `etchy`), installed through Plugins → Add New → Upload Plugin and updated from then on through the self-hosted update channel (`Blazzzar/etchy-updates`: stable and beta tracks, check now, one-click rollback). The plugin serves the tool's one self-contained page at `/etchy/` (`/?etchy=app` with plain permalinks), open to anyone with the link and sent without caching so an update shows at once; adds the `[etchy]` shortcode (an embed with a link to the full-screen page), an Etchy item in the wp-admin menu and \"Open Etchy\" in its plugin row. In the tool: the name beside the version, the page title, the phone notice and About say Etchy; downloads are named `…-etchy.tif`, `…-etchy.svg` and `etchy-presets.json` and carry \"Etchy\" in the TIFF's Software tag. Presets saved in the browser under the old name are still read, and the presets file keeps the Photoshop plugin's format, so files still move both ways. Screening results are unchanged: the engine is still the Cutline 2.0.0 plugin's, byte for byte.</p>"
+				"changelog": "<h4>3.1.1</h4><p>Proof build: nothing in Etchy changes except the version number. It exists to show an update arriving through the channel as a one-click update.</p>"
 			}
 		},
 		"beta": {
@@ -27,7 +27,7 @@
 	"releases": [
 		{
 			"version": "3.1.1",
-			"released": "2026-12-21",
+			"released": "2026-12-22",
 			"download_url": "https://blazzzar.github.io/etchy-updates/zips/etchy-3.1.1.zip"
 		},
 		{
