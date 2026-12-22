@@ -14,17 +14,22 @@
 			}
 		},
 		"beta": {
-			"version": "3.1.1",
+			"version": "3.1.2",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/etchy-updates/zips/etchy-3.1.1.zip",
+			"download_url": "https://blazzzar.github.io/etchy-updates/zips/etchy-3.1.2.zip",
 			"sections": {
-				"changelog": "<h4>3.1.1</h4><p>Proof build: nothing in Etchy changes except the version number. It exists to show an update arriving through the channel as a one-click update.</p>"
+				"changelog": "<h4>3.1.2</h4><p>The Kitemath Spark at the top left goes back to the Kitemath Tools homepage. It asks first if you have work open. On a phone, the notice links there too.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "3.1.2",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/etchy-updates/zips/etchy-3.1.2.zip"
+		},
 		{
 			"version": "3.1.1",
 			"released": "2026-12-22",
